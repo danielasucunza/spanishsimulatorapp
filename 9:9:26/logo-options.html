@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Spanish Logo Options</title>
+  <style>
+    :root {
+      --cream: #faf7f3;
+      --card: #fffefa;
+      --ink: #202024;
+      --muted: #858693;
+      --border: #e5dacd;
+      --orange: #f27024;
+      --teal: #238f8c;
+      --teal-dark: #15343a;
+      --yellow: #ffd879;
+      --purple: #493546;
+      --shadow: 0 12px 30px rgba(45, 35, 25, 0.09);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      border-top: 14px solid var(--purple);
+      background: var(--cream);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+
+    main {
+      width: min(100% - 32px, 1180px);
+      margin: 0 auto;
+      padding: 48px 0 80px;
+    }
+
+    h1, h2 {
+      font-family: Georgia, serif;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      max-width: 850px;
+      margin: 12px 0 16px;
+      font-size: clamp(2.4rem, 5vw, 4.8rem);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      border-radius: 999px;
+      padding: 8px 15px;
+      background: #e8f7f5;
+      color: var(--teal);
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.76rem;
+      font-weight: 900;
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: 0 0 34px;
+      color: var(--muted);
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .option {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+
+    .preview {
+      display: grid;
+      place-items: center;
+      min-height: 280px;
+      padding: 28px;
+      background:
+        radial-gradient(circle at top right, rgba(255,216,121,0.25), transparent 30%),
+        linear-gradient(135deg, #15343a, #238f8c);
+    }
+
+    .details {
+      padding: 24px;
+    }
+
+    .details h2 {
+      margin: 0 0 8px;
+      font-size: 1.7rem;
+    }
+
+    .details p {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .mini-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .mini {
+      display: grid;
+      place-items: center;
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+      background: white;
+      border: 1px solid var(--border);
+    }
+
+    .wordmark {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: white;
+      border: 1px solid var(--border);
+      font-weight: 900;
+      color: var(--orange);
+      font-family: Georgia, serif;
+      font-size: 1.15rem;
+      white-space: nowrap;
+    }
+
+    .badge {
+      display: inline-flex;
+      border-radius: 999px;
+      padding: 7px 12px;
+      background: #fff0e5;
+      color: var(--orange);
+      font-size: 0.76rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    svg { display: block; max-width: 100%; height: auto; }
+
+    @media (max-width: 980px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 680px) {
+      .grid { grid-template-columns: 1fr; }
+      .preview { min-height: 230px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="eyebrow">Brand Preview</span>
+    <h1>Logo and favicon options for Real Spanish.</h1>
+    <p class="intro">Choose the direction that feels most like your academy: adult, travel-focused, warm, and practical. Each option can work as a favicon, phone app icon, and small header logo.</p>
+
+    <section class="grid">
+      <article class="option">
+        <div class="preview">
+          <svg viewBox="0 0 220 220" width="170" aria-label="Passport stamp logo">
+            <defs>
+              <linearGradient id="g1" x1="30" y1="20" x2="190" y2="200">
+                <stop stop-color="#2fb4ad"/><stop offset="1" stop-color="#15343a"/>
+              </linearGradient>
+            </defs>
+            <rect x="24" y="24" width="172" height="172" rx="42" fill="#fffefa"/>
+            <rect x="42" y="42" width="136" height="136" rx="34" fill="url(#g1)"/>
+            <circle cx="146" cy="72" r="26" fill="#ffd879"/>
+            <path d="M72 137c23-36 48-58 82-69 8-3 17 4 15 13-6 35-28 63-63 84-8 5-17 2-22-5l-12-23Z" fill="#fffefa"/>
+            <path d="M80 134l-18-23 20-8 15 18-17 13Z" fill="#f27024"/>
+            <path d="M112 163l15 19 9-20-18-15-6 16Z" fill="#f27024"/>
+            <path d="M92 128l-28 28" stroke="#ffd879" stroke-width="10" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="details">
+          <span class="badge">Option 1</span>
+          <h2>Passport Stamp</h2>
+          <p>Closest to the current app icon. Friendly, travel-forward, and easy to recognize on a phone.</p>
+          <div class="mini-row">
+            <div class="mini">
+              <svg viewBox="0 0 220 220" width="38"><rect x="42" y="42" width="136" height="136" rx="34" fill="#238f8c"/><circle cx="146" cy="72" r="26" fill="#ffd879"/><path d="M72 137c23-36 48-58 82-69 8-3 17 4 15 13-6 35-28 63-63 84-8 5-17 2-22-5l-12-23Z" fill="#fffefa"/><path d="M80 134l-18-23 20-8 15 18-17 13Z" fill="#f27024"/></svg>
+            </div>
+            <div class="wordmark">✈️ Real Spanish</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="option">
+        <div class="preview">
+          <svg viewBox="0 0 220 220" width="170" aria-label="Speech pin logo">
+            <defs>
+              <linearGradient id="g2" x1="28" y1="24" x2="194" y2="192">
+                <stop stop-color="#f27024"/><stop offset="1" stop-color="#238f8c"/>
+              </linearGradient>
+            </defs>
+            <rect x="24" y="24" width="172" height="172" rx="48" fill="#fffefa"/>
+            <path d="M110 34c41 0 74 31 74 69 0 52-74 91-74 91s-74-39-74-91c0-38 33-69 74-69Z" fill="url(#g2)"/>
+            <path d="M72 94h76" stroke="#fffefa" stroke-width="14" stroke-linecap="round"/>
+            <path d="M72 124h48" stroke="#fffefa" stroke-width="14" stroke-linecap="round" opacity=".72"/>
+            <path d="M142 72c13 7 21 19 21 34" stroke="#ffd879" stroke-width="9" stroke-linecap="round" fill="none"/>
+            <text x="110" y="127" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="74" fill="#fffefa">ñ</text>
+          </svg>
+        </div>
+        <div class="details">
+          <span class="badge">Option 2</span>
+          <h2>Speech Pin</h2>
+          <p>Best if you want the brand to say “real communication while traveling” immediately.</p>
+          <div class="mini-row">
+            <div class="mini">
+              <svg viewBox="0 0 220 220" width="38"><path d="M110 34c41 0 74 31 74 69 0 52-74 91-74 91s-74-39-74-91c0-38 33-69 74-69Z" fill="#238f8c"/><text x="110" y="127" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="74" fill="#fffefa">ñ</text></svg>
+            </div>
+            <div class="wordmark">📍 Real Spanish</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="option">
+        <div class="preview">
+          <svg viewBox="0 0 220 220" width="170" aria-label="Real Spanish monogram logo">
+            <defs>
+              <linearGradient id="g3" x1="34" y1="30" x2="188" y2="190">
+                <stop stop-color="#15343a"/><stop offset=".68" stop-color="#238f8c"/><stop offset="1" stop-color="#ffd879"/>
+              </linearGradient>
+            </defs>
+            <rect x="24" y="24" width="172" height="172" rx="48" fill="url(#g3)"/>
+            <circle cx="162" cy="62" r="23" fill="#ffd879"/>
+            <path d="M58 154c30-45 63-76 107-94" stroke="#fffefa" stroke-width="13" stroke-linecap="round"/>
+            <text x="108" y="133" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="82" fill="#fffefa">RS</text>
+            <path d="M78 73c13-10 26-10 39 0 10 8 20 8 31 0" stroke="#f27024" stroke-width="10" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <div class="details">
+          <span class="badge">Option 3</span>
+          <h2>Premium Monogram</h2>
+          <p>More academy-like and premium. Strong if you want the app to feel like a course product.</p>
+          <div class="mini-row">
+            <div class="mini">
+              <svg viewBox="0 0 220 220" width="38"><rect x="24" y="24" width="172" height="172" rx="48" fill="#238f8c"/><text x="108" y="133" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="82" fill="#fffefa">RS</text></svg>
+            </div>
+            <div class="wordmark">Real Spanish</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="option">
+        <div class="preview">
+          <svg viewBox="0 0 220 220" width="170" aria-label="Travel phrase cards logo">
+            <rect x="24" y="24" width="172" height="172" rx="46" fill="#15343a"/>
+            <rect x="54" y="52" width="92" height="118" rx="20" fill="#fffefa" transform="rotate(-7 100 111)"/>
+            <rect x="76" y="44" width="92" height="118" rx="20" fill="#ffd879" transform="rotate(7 122 103)"/>
+            <rect x="63" y="70" width="70" height="10" rx="5" fill="#238f8c"/>
+            <rect x="63" y="95" width="52" height="10" rx="5" fill="#f27024"/>
+            <text x="124" y="123" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="56" fill="#15343a">¿?</text>
+            <path d="M54 168l34-31" stroke="#f27024" stroke-width="12" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="details">
+          <span class="badge">Option 4</span>
+          <h2>Phrase Cards</h2>
+          <p>Very clear for a freebie: phrases, practice cards, and quick travel Spanish.</p>
+          <div class="mini-row">
+            <div class="mini">
+              <svg viewBox="0 0 220 220" width="38"><rect x="24" y="24" width="172" height="172" rx="46" fill="#15343a"/><rect x="76" y="44" width="92" height="118" rx="20" fill="#ffd879" transform="rotate(7 122 103)"/><text x="124" y="123" text-anchor="middle" font-family="Georgia, serif" font-weight="900" font-size="56" fill="#15343a">¿?</text></svg>
+            </div>
+            <div class="wordmark">¿? Real Spanish</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="option">
+        <div class="preview">
+          <svg viewBox="0 0 220 220" width="170" aria-label="Sun route logo">
+            <rect x="24" y="24" width="172" height="172" rx="48" fill="#fffefa"/>
+            <circle cx="154" cy="72" r="32" fill="#ffd879"/>
+            <path d="M54 158c23-49 54-76 92-81" stroke="#238f8c" stroke-width="16" stroke-linecap="round" fill="none"/>
+            <path d="M72 149l-28 24" stroke="#f27024" stroke-width="13" stroke-linecap="round"/>
+            <path d="M91 132l-22 26" stroke="#f27024" stroke-width="13" stroke-linecap="round" opacity=".7"/>
+            <path d="M124 90l30 18 18-34" stroke="#15343a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            <text x="76" y="94" font-family="Georgia, serif" font-weight="900" font-size="47" fill="#15343a">ñ</text>
+          </svg>
+        </div>
+        <div class="details">
+          <span class="badge">Option 5</span>
+          <h2>Sun Route</h2>
+          <p>Warmest and most Latin America travel-inspired. Less “app icon,” more destination feeling.</p>
+          <div class="mini-row">
+            <div class="mini">
+              <svg viewBox="0 0 220 220" width="38"><rect x="24" y="24" width="172" height="172" rx="48" fill="#fffefa"/><circle cx="154" cy="72" r="32" fill="#ffd879"/><path d="M54 158c23-49 54-76 92-81" stroke="#238f8c" stroke-width="16" stroke-linecap="round" fill="none"/><text x="76" y="94" font-family="Georgia, serif" font-weight="900" font-size="47" fill="#15343a">ñ</text></svg>
+            </div>
+            <div class="wordmark">☀️ Real Spanish</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="option">
+        <div class="preview">
+          <svg viewBox="0 0 220 220" width="170" aria-label="Travel academy badge logo">
+            <rect x="24" y="24" width="172" height="172" rx="48" fill="#238f8c"/>
+            <circle cx="110" cy="110" r="66" fill="#fffefa"/>
+            <circle cx="110" cy="110" r="49" fill="none" stroke="#ffd879" stroke-width="12"/>
+            <path d="M78 123l32-48 32 48H78Z" fill="#15343a"/>
+            <path d="M94 123l16-24 16 24H94Z" fill="#f27024"/>
+            <path d="M73 143h74" stroke="#238f8c" stroke-width="10" stroke-linecap="round"/>
+            <path d="M87 157h46" stroke="#238f8c" stroke-width="10" stroke-linecap="round" opacity=".55"/>
+          </svg>
+        </div>
+        <div class="details">
+          <span class="badge">Option 6</span>
+          <h2>Academy Badge</h2>
+          <p>Feels like a course badge or certificate. Good if the app becomes a student bonus.</p>
+          <div class="mini-row">
+            <div class="mini">
+              <svg viewBox="0 0 220 220" width="38"><rect x="24" y="24" width="172" height="172" rx="48" fill="#238f8c"/><circle cx="110" cy="110" r="66" fill="#fffefa"/><path d="M78 123l32-48 32 48H78Z" fill="#15343a"/></svg>
+            </div>
+            <div class="wordmark">Real Spanish</div>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 220" role="img" aria-label="The Online Spanish Teacher Real Spanish Travel Simulator">
+  <defs>
+    <linearGradient id="bg" x1="26" y1="26" x2="164" y2="164" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1fb5a6"/>
+      <stop offset="1" stop-color="#0d3d4a"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="118" y1="123" x2="173" y2="178" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff9148"/>
+      <stop offset="1" stop-color="#ff7a2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="980" height="220" fill="none"/>
+  <g transform="translate(16 20)">
+    <rect x="0" y="0" width="180" height="180" rx="42" fill="url(#bg)"/>
+    <path d="M5 128 C31 97 58 72 91 54" stroke="#fff6ec" stroke-width="13" stroke-linecap="round" fill="none"/>
+    <path d="M25 166 C51 120 73 84 97 56" stroke="#fff6ec" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <path d="M62 167 C71 126 84 91 102 62" stroke="#ff7a2f" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M91 168 C94 132 102 99 116 68" stroke="#fff6ec" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <path d="M111 154 C119 133 135 122 154 122 C158 108 169 99 180 99 L180 180 L110 180 C108 169 108 161 111 154Z" fill="url(#cloud)"/>
+    <path d="M93 34 L160 50 L142 68 L131 60 L111 89 L96 84 L113 53 L87 46 Z" fill="#fff6ec"/>
+    <path d="M124 49 L130 28 C132 22 143 21 140 30 L132 54 Z" fill="#fff6ec"/>
+    <path d="M126 60 L151 77 C158 82 152 92 145 87 L121 70 Z" fill="#fff6ec"/>
+    <path d="M105 54 L82 63 C74 66 70 55 78 52 L98 46 Z" fill="#fff6ec"/>
+  </g>
+  <line x1="232" y1="24" x2="232" y2="196" stroke="#e6e7e8" stroke-width="2"/>
+  <g transform="translate(278 42)">
+    <text x="0" y="22" font-family="Montserrat, Avenir, system-ui, sans-serif" font-size="20" font-weight="800" letter-spacing="8" fill="#0f7f7b">THE ONLINE SPANISH TEACHER</text>
+    <text x="0" y="98" font-family="Georgia, 'Playfair Display', serif" font-size="70" font-weight="900" fill="#ff7a2f">Real Spanish</text>
+    <text x="4" y="154" font-family="Montserrat, Avenir, system-ui, sans-serif" font-size="39" font-weight="900" letter-spacing="10" fill="#0d3d4a">TRAVEL SIMULATOR</text>
+  </g>
+</svg>

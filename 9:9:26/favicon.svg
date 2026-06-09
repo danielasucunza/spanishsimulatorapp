@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Real Spanish Travel Simulator app icon">
+  <defs>
+    <linearGradient id="bg" x1="82" y1="78" x2="430" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1fb5a6"/>
+      <stop offset="1" stop-color="#0d3d4a"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="332" y1="320" x2="444" y2="430" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff9148"/>
+      <stop offset="1" stop-color="#ff7a2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#fff6ec"/>
+  <rect x="64" y="64" width="384" height="384" rx="82" fill="url(#bg)"/>
+  <path d="M72 344 C126 279 180 225 250 188" stroke="#fff6ec" stroke-width="28" stroke-linecap="round" fill="none"/>
+  <path d="M114 424 C168 328 214 250 265 190" stroke="#fff6ec" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M190 424 C210 336 238 258 275 196" stroke="#ff7a2f" stroke-width="18" stroke-linecap="round" fill="none"/>
+  <path d="M250 424 C255 346 272 273 304 205" stroke="#fff6ec" stroke-width="15" stroke-linecap="round" fill="none" opacity=".92"/>
+  <path d="M292 395 C310 350 343 326 384 327 C392 298 416 279 448 279 L448 448 L289 448 C286 429 287 412 292 395Z" fill="url(#cloud)"/>
+  <path d="M250 134 L393 168 L354 205 L331 188 L288 250 L255 239 L292 174 L237 159 Z" fill="#fff6ec"/>
+  <path d="M317 166 L331 121 C333 114 339 109 347 109 C355 109 360 117 357 124 L338 176 Z" fill="#fff6ec"/>
+  <path d="M322 190 L374 226 C381 231 381 241 374 246 C369 249 363 249 358 245 L309 211 Z" fill="#fff6ec"/>
+  <path d="M278 177 L229 197 C222 200 214 196 212 189 C211 184 214 179 219 177 L263 163 Z" fill="#fff6ec"/>
+</svg>
+
